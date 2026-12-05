@@ -1,1 +1,128 @@
+@charset "UTF-8";
 
+/* =========================================
+   1. CONFIGURAÇÕES DO FORMULÁRIO
+========================================= */
+
+form {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+}
+
+fieldset {
+    border: none;
+}
+
+/* =========================================
+   2. ORGANIZAÇÃO DOS CAMPOS
+========================================= */
+
+.campo {
+    margin-bottom: 18px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 7px;
+    color: #49372a;
+    font-weight: bold;
+}
+
+/* =========================================
+   3. CAMPOS DE ENTRADA
+========================================= */
+
+.campo input[type="text"],
+.campo input[type="email"],
+.campo input[type="number"],
+.campo input[type="url"],
+.campo input[type="tel"],
+.campo select,
+.campo textarea {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    padding: 11px;
+    border: 1px solid #d5c8b8;
+    border-radius: 5px;
+    background-color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #333
+}
+
+/* =========================================
+   4. EFEITO DE FOCO
+========================================= */
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    outline: 2px solid #a8896b;
+    outline-offset: 1px;
+    background-color: #fffdf9;
+}
+
+/* =========================================
+   5. OPÇÕES DE SELEÇÃO
+========================================= */
+
+.campo input[type="radio"],
+.campo input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.campo label:has(input[type="radio"]),
+.campo label.checkbox {
+    display: inline-block;
+    margin-right: 15px;
+    font-weight: normal;
+    color: #49372a;
+}
+
+/* =========================================
+   6. BOTÃO DE ENVIO
+========================================= */
+
+.botao {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #49372a;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.botao:hover {
+    background-color: #80634c;
+}
+
+/* =========================================
+   7. RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 600px) {
+
+    form {
+        padding: 15px;
+    }
+
+    .campo input,
+    .campo select,
+    .campo textarea {
+        max-width: 100%;
+    }
+
+    .botao {
+        width: 100%;
+    }
+}
