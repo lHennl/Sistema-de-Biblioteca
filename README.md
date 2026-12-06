@@ -61,19 +61,9 @@ Desenvolver uma plataforma digital que facilite a exploração de livros, reunin
 
 O repositório está organizado em diretórios específicos, facilitando a localização dos arquivos e o acesso aos códigos utilizados no desenvolvimento.
 
-### Diretórios
-
-| Pasta | Descrição |
-|---|---|
-| [Códigos HTML](./C%C3%B3digos%20HTML/) | Arquivos responsáveis pela estrutura das páginas. |
-| [Códigos CSS](./C%C3%B3digos%20CSS/) | Arquivos responsáveis pela estilização e aparência visual. |
-| [Códigos Java Script](./C%C3%B3digos%20Java%20Script/) | Arquivos relacionados à interatividade da plataforma. |
-| [Imagens](./Imagens/) | Recursos gráficos utilizados no projeto. |
-| Prints | Capturas de tela das páginas da plataforma (em breve). |
-
 ### Arquivos HTML
 
-- [home.html](./C%C3%B3digos%20HTML/home.html)
+- [home.html](https://github.com/lHennl/Sistema-de-Biblioteca/blob/a016140c0407f49d14c071dd4cbb04847725f5d9/C%C3%B3digos%20HTML/home.html)
 - [livros.html](./C%C3%B3digos%20HTML/livros.html)
 - [cadastrar.html](./C%C3%B3digos%20HTML/cadastrar.html)
 - [consultar.html](./C%C3%B3digos%20HTML/consultar.html)
