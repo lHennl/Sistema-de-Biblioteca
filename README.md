@@ -111,7 +111,7 @@ O projeto considera a importância de uma interface organizada, com atenção à
 
 ### Apresentação do projeto
 - [Acessar Slides do Projeto](https://view.genially.com/6b14886fb1c9fa8f476f50c9)
-- 
+
 > A apresentação também está disponível na pasta `Slides/` do repositório Tooca.
 
 > [!IMPORTANT]
