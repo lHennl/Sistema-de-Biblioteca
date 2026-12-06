@@ -1,10 +1,3 @@
-
-# Tooca
-
-### Plataforma Digital de Leitura
-
----
-
 ## Sumário
 
 1. [Sobre o projeto](#sobre-o-projeto)
@@ -22,21 +15,35 @@
 
 ---
 
+<!-- Essa parte seria a descrição do projeto (Sobre) -->
+
 ## Sobre o projeto
 
 O **Tooca** é um projeto acadêmico que consiste no desenvolvimento de uma plataforma digital voltada à leitura e à exploração de livros. Sua proposta é reunir diferentes gêneros literários em um ambiente organizado, facilitando a descoberta de obras e a consulta de informações.
+
+> [!NOTE]
+> **É importante destacar que o projeto está em desenvolvimento contínuo, ou seja, pode haver erros e itens ainda não adicionados**
+
+<!-- Essa parte seria o Objetivo do projeto (objetivo) -->
 
 ## Objetivo
 
 Incentivar o hábito da leitura por meio de uma plataforma intuitiva, organizada e de fácil navegação, proporcionando uma experiência prática na exploração de livros.
 
+<!-- Problema identificado (Problema identificado) -->
+
 ## Problema identificado
 
 A dificuldade de encontrar livros de diferentes gêneros, descobrir novas obras e organizar interesses literários em um único ambiente.
 
+<!-- Solução Proposta (Solução Proposta) -->
+
 ## Solução proposta
 
 Desenvolver uma plataforma digital que facilite a exploração de livros, reunindo categorias literárias, pesquisa e espaços destinados à descoberta de novas leituras.
+
+<!-- Essa parte seria as Funcionalidades do projeto (Funcionalidades) -->
+<!-- Tô fazendo isso só para dividir -->
 
 ## Funcionalidades
 
@@ -49,6 +56,8 @@ Desenvolver uma plataforma digital que facilite a exploração de livros, reunin
 > [!NOTE]
 > As funcionalidades apresentadas correspondem à proposta do projeto. Sua disponibilidade depende da implementação na versão atual.
 
+<!-- Essa parte seria as Tecnologias e Conteúdos Utilizados no projeto (Tecnologias e Conteúdos Utilizados) -->
+
 ## Tecnologias utilizadas
 
 | Tecnologia | Aplicação |
@@ -57,6 +66,8 @@ Desenvolver uma plataforma digital que facilite a exploração de livros, reunin
 | CSS3 | Estilização e identidade visual |
 | JavaScript | Interatividade e comportamento |
 
+<!-- Estrutura do Repositório (Estrutura do repositório) -->
+
 ## Estrutura do repositório
 
 O repositório está organizado em diretórios específicos, facilitando a localização dos arquivos e o acesso aos códigos utilizados no desenvolvimento.
@@ -64,19 +75,19 @@ O repositório está organizado em diretórios específicos, facilitando a local
 ### Arquivos HTML
 
 - [home.html](https://github.com/lHennl/Sistema-de-Biblioteca/blob/a016140c0407f49d14c071dd4cbb04847725f5d9/C%C3%B3digos%20HTML/home.html)
-- [livros.html](./C%C3%B3digos%20HTML/livros.html)
-- [cadastrar.html](./C%C3%B3digos%20HTML/cadastrar.html)
-- [consultar.html](./C%C3%B3digos%20HTML/consultar.html)
-- [sobre.html](./C%C3%B3digos%20HTML/sobre.html)
+- [livros.html](https://github.com/lHennl/Sistema-de-Biblioteca/blob/a016140c0407f49d14c071dd4cbb04847725f5d9/C%C3%B3digos%20HTML/livros.html)
+- [cadastrar.html](https://github.com/lHennl/Sistema-de-Biblioteca/blob/a016140c0407f49d14c071dd4cbb04847725f5d9/C%C3%B3digos%20HTML/cadastrar.html)
+- [consultar.html](https://github.com/lHennl/Sistema-de-Biblioteca/blob/a016140c0407f49d14c071dd4cbb04847725f5d9/C%C3%B3digos%20HTML/consultar.html)
+- [sobre.html](https://github.com/lHennl/Sistema-de-Biblioteca/blob/a016140c0407f49d14c071dd4cbb04847725f5d9/C%C3%B3digos%20HTML/sobre.html)
 
 ### Arquivos CSS
 
-- [estilo.css](./C%C3%B3digos%20CSS/estilo.css)
-- [estilocontato.css](./C%C3%B3digos%20CSS/estilocontato.css)
+- [estilo.css](https://github.com/lHennl/Sistema-de-Biblioteca/blob/a016140c0407f49d14c071dd4cbb04847725f5d9/C%C3%B3digos%20CSS/estilo.css)
+- [estilocontato.css](https://github.com/lHennl/Sistema-de-Biblioteca/blob/a016140c0407f49d14c071dd4cbb04847725f5d9/C%C3%B3digos%20CSS/estilocontato.css)
 
 ### Arquivos JavaScript
 
-- [Depois renomeie.js](./C%C3%B3digos%20Java%20Script/Depois%20renomeie.js)
+- [Depois renomeie.js](https://github.com/lHennl/Sistema-de-Biblioteca/blob/a016140c0407f49d14c071dd4cbb04847725f5d9/C%C3%B3digos%20Java%20Script/Depois%20renomeie.js)
 
 > [!TIP]
 > Utilize os links acima para acessar diretamente os diretórios e arquivos correspondentes dentro do repositório.
@@ -98,7 +109,10 @@ O projeto considera a importância de uma interface organizada, com atenção à
 
 ## Documentação
 
-Este repositório reúne os códigos-fonte, arquivos de estilização, recursos visuais e materiais relacionados ao desenvolvimento do Paginare.
+### Apresentação do projeto
+- [Acessar Slides do Projeto](https://view.genially.com/6b14886fb1c9fa8f476f50c9)
+- 
+> A apresentação também está disponível na pasta `Slides/` do repositório Tooca.
 
 > [!IMPORTANT]
 > Os arquivos podem receber atualizações durante o desenvolvimento. Consulte o repositório para acompanhar as versões mais recentes.
