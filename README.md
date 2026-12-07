@@ -85,10 +85,6 @@ O repositório está organizado em diretórios específicos, facilitando a local
 - [estilo.css](https://github.com/lHennl/Sistema-de-Biblioteca/blob/a016140c0407f49d14c071dd4cbb04847725f5d9/C%C3%B3digos%20CSS/estilo.css)
 - [estilocontato.css](https://github.com/lHennl/Sistema-de-Biblioteca/blob/a016140c0407f49d14c071dd4cbb04847725f5d9/C%C3%B3digos%20CSS/estilocontato.css)
 
-### Arquivos JavaScript
-
-- [Depois renomeie.js](https://github.com/lHennl/Sistema-de-Biblioteca/blob/a016140c0407f49d14c071dd4cbb04847725f5d9/C%C3%B3digos%20Java%20Script/Depois%20renomeie.js)
-
 > [!TIP]
 > Utilize os links acima para acessar diretamente os diretórios e arquivos correspondentes dentro do repositório.
 
