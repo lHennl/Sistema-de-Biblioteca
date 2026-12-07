@@ -110,6 +110,11 @@ O projeto considera a importância de uma interface organizada, com atenção à
 
 > A apresentação também está disponível na pasta `Slides/` do repositório Tooca.
 
+### Apresentação da documentação
+- [Acessar Documentação do Projeto](https://www.overleaf.com/project/6b156c25c7a6072888ece8ef/share#1d4619495415b38cb30d3a821696b5d5037519f474956d3f)
+
+> A apresentação também está disponível na pasta `Documentação/` do repositório Tooca.
+
 > [!IMPORTANT]
 > Os arquivos podem receber atualizações durante o desenvolvimento. Consulte o repositório para acompanhar as versões mais recentes.
 
